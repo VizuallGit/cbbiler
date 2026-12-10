@@ -30,3 +30,4 @@ Thumbs.db
 # Udgives af composer install (Drift: Ret git)
 /public/vendor/iconamic
 /public/vendor/statamic-iconify
+/public/vendor/modo-core
