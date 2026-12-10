@@ -27,3 +27,6 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+# Udgives af composer install (Drift: Ret git)
+/public/vendor/iconamic
+/public/vendor/statamic-iconify
