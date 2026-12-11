@@ -5449,16 +5449,16 @@
         },
         {
             "name": "statamic-addon/modo-core",
-            "version": "v1.14.2",
+            "version": "v1.15.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:VizuallGit/statamic-addon-modo-core.git",
-                "reference": "a283bec4b274e97b50bcbe0ffd51f6040714914b"
+                "reference": "9109767beb6e2ef449e562d9f791d19dbd726306"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://repo.packagist.com/vizuall/dists/statamic-addon/modo-core/1.14.2.0/a283bec4b274e97b50bcbe0ffd51f6040714914b.zip",
-                "reference": "a283bec4b274e97b50bcbe0ffd51f6040714914b",
+                "url": "https://repo.packagist.com/vizuall/dists/statamic-addon/modo-core/1.15.0.0/9109767beb6e2ef449e562d9f791d19dbd726306.zip",
+                "reference": "9109767beb6e2ef449e562d9f791d19dbd726306",
                 "shasum": ""
             },
             "require": {
@@ -5492,11 +5492,11 @@
             ],
             "description": "MODO° Core – fælles fundament for MODO°-modulerne: AI-forbindelse, kø, faste navne og pause.",
             "support": {
-                "source": "https://github.com/VizuallGit/statamic-addon-modo-core/tree/v1.14.2",
+                "source": "https://github.com/VizuallGit/statamic-addon-modo-core/tree/v1.15.0",
                 "issues": "https://github.com/VizuallGit/statamic-addon-modo-core/issues"
             },
-            "time": "2026-12-09T09:10:00+00:00",
-            "published-time": "2026-12-09T09:10:29+00:00"
+            "time": "2026-12-10T11:13:55+00:00",
+            "published-time": "2026-12-10T21:47:52+00:00"
         },
         {
             "name": "statamic/cms",
