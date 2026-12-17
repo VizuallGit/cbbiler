@@ -16,7 +16,7 @@
                     aria-label="Se billeder af {{ title | sanitize }}"
                 >
                     {{ featured_image limit="1" }}
-                        {{ glide :src="path" width="500" }}
+                        {{ glide :src="id" width="500" }}
                             <img width="{{ width }}" height="{{ height }}" class="w-full h-full object-cover" src="{{ url }}" alt="">
                         {{ /glide }}
                     {{ /featured_image }}
@@ -78,7 +78,7 @@
                                         x-show="i === {{ index | subtract:1 }}"
                                         class="m-0 flex items-center justify-center"
                                     >
-                                        {{ glide :src="path" width="1600" quality="85" }}
+                                        {{ glide :src="id" width="1600" quality="85" }}
                                             <img
                                                 class="max-h-[85vh] w-auto max-w-full object-contain"
                                                 src="{{ url }}"
