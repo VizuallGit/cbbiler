@@ -9789,16 +9789,16 @@
         },
         {
             "name": "webonyx/graphql-php",
-            "version": "v15.53.1",
+            "version": "v15.54.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webonyx/graphql-php.git",
-                "reference": "653e63edb16174c29aa3fa9af3d55c6d284a96a9"
+                "reference": "de8262df3c95d4c68db2089b1f0b1cfa53b2a6f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/653e63edb16174c29aa3fa9af3d55c6d284a96a9",
-                "reference": "653e63edb16174c29aa3fa9af3d55c6d284a96a9",
+                "url": "https://api.github.com/repos/webonyx/graphql-php/zipball/de8262df3c95d4c68db2089b1f0b1cfa53b2a6f8",
+                "reference": "de8262df3c95d4c68db2089b1f0b1cfa53b2a6f8",
                 "shasum": ""
             },
             "require": {
@@ -9851,7 +9851,7 @@
             ],
             "support": {
                 "issues": "https://github.com/webonyx/graphql-php/issues",
-                "source": "https://github.com/webonyx/graphql-php/tree/v15.53.1"
+                "source": "https://github.com/webonyx/graphql-php/tree/v15.54.0"
             },
             "funding": [
                 {
@@ -9863,8 +9863,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-12-17T07:32:51+00:00",
-            "published-time": "2026-12-17T07:32:57+00:00"
+            "time": "2026-12-17T09:10:04+00:00",
+            "published-time": "2026-12-17T09:10:12+00:00"
         },
         {
             "name": "wilderborn/partyline",
