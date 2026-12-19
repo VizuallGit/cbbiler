@@ -5500,16 +5500,16 @@
         },
         {
             "name": "statamic/cms",
-            "version": "v6.44.3",
+            "version": "v6.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/statamic/cms.git",
-                "reference": "5b603027727dac02cfc51e5333291ce05de862d7"
+                "reference": "23b38e97b18c508092563ea2466b3bf49cb31e89"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/statamic/cms/zipball/5b603027727dac02cfc51e5333291ce05de862d7",
-                "reference": "5b603027727dac02cfc51e5333291ce05de862d7",
+                "url": "https://api.github.com/repos/statamic/cms/zipball/23b38e97b18c508092563ea2466b3bf49cb31e89",
+                "reference": "23b38e97b18c508092563ea2466b3bf49cb31e89",
                 "shasum": ""
             },
             "require": {
@@ -5556,7 +5556,7 @@
                 "google/cloud-translate": "^1.6",
                 "larastan/larastan": "^3.12.3",
                 "laravel/pao": "^1.1",
-                "laravel/pint": "1.16.0",
+                "laravel/pint": "1.32.3",
                 "laravel/socialite": "^5.28",
                 "mockery/mockery": "^1.6.10",
                 "orchestra/testbench": "^10.8 || ^11.0",
@@ -5609,7 +5609,7 @@
             ],
             "support": {
                 "issues": "https://github.com/statamic/cms/issues",
-                "source": "https://github.com/statamic/cms/tree/v6.44.3"
+                "source": "https://github.com/statamic/cms/tree/v6.45.0"
             },
             "funding": [
                 {
@@ -5617,8 +5617,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-11T02:51:06+00:00",
-            "published-time": "2026-12-11T02:51:15+00:00"
+            "time": "2026-12-18T21:44:36+00:00",
+            "published-time": "2026-12-18T21:44:44+00:00"
         },
         {
             "name": "statamic/stringy",
